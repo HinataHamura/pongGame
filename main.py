@@ -4,6 +4,8 @@ from ball import Ball
 from scoreboard import Scoreboard
 import time
 
+# Added score system update
+
 screen = Screen()
 screen.bgcolor("#64CCC5")
 screen.setup(width=800, height=600)
